@@ -1,0 +1,6 @@
+{
+  "name": "SiSA - Eventos Científicos IFCE Cedro",
+  "description": "Sistema de Gerenciamento de Eventos Acadêmicos e Científicos do IFCE Campus Cedro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
